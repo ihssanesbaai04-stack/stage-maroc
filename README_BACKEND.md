@@ -57,3 +57,11 @@ Le pied de page l'indique : « Données démo (sans XAMPP) ».
 - Les mots de passe créés automatiquement sont « stage-maroc » :
   à changer pour un vrai site (et il faudra ajouter une vraie connexion
   avec des comptes utilisateurs).
+
+## Mettre le site en ligne
+
+Pour publier le site sur Internet (hébergement gratuit), suis le
+guide **DEPLOYMENT.md** : tout y est expliqué étape par étape
+(InfinityFree pour l'API + la base, Vercel en variante démo).
+L'adresse de l'API se règle avec la variable `VITE_API_URL`
+(voir `.env.example`).

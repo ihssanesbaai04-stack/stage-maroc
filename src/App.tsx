@@ -347,8 +347,8 @@ export default function App() {
             Accueil · Offres · Mes candidatures · Espace entreprise · Admin
             <br />
             {apiOn
-              ? "✓ Connecté à MySQL (XAMPP) : les données sont enregistrées."
-              : "Données démo (sans XAMPP) : lance XAMPP pour enregistrer dans MySQL."}
+              ? "✓ Connecté à MySQL : les données sont enregistrées."
+              : "Données démo : l'API n'est pas joignable, les données ne sont pas enregistrées."}
           </div>
         </div>
       </footer>

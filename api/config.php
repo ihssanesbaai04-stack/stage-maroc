@@ -15,11 +15,17 @@
  * ce qui protège contre les injections SQL.
  */
 
-// --- Réglages de la base de données (à changer seulement si besoin) ---
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'stage_maroc');
-define('DB_USER', 'root');
-define('DB_PASS', ''); // vide par défaut sous XAMPP
+// --- Réglages de la base de données ---
+// En local (XAMPP), ne rien changer : les valeurs par défaut suffisent.
+// En ligne (InfinityFree ou autre hébergeur), deux choix :
+//   1. Modifier directement les 4 valeurs ci-dessous avec celles
+//      données par l'hébergeur (le plus simple, voir DEPLOYMENT.md).
+//   2. Ou définir les variables d'environnement DB_HOST, DB_NAME,
+//      DB_USER et DB_PASS sur le serveur : elles sont lues en priorité.
+define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
+define('DB_NAME', getenv('DB_NAME') ?: 'stage_maroc');
+define('DB_USER', getenv('DB_USER') ?: 'root');
+define('DB_PASS', getenv('DB_PASS') ?: ''); // vide par défaut sous XAMPP
 
 // --- En-têtes : on répond toujours en JSON ---
 header('Content-Type: application/json; charset=utf-8');

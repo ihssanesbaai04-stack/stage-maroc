@@ -1,14 +1,25 @@
-// src/api.ts — Couche API PHP + MySQL (XAMPP) avec repli sur les données démo.
+// src/api.ts — Couche API PHP + MySQL avec repli sur les données démo.
 //
-// Quand XAMPP tourne sur le PC (http://localhost/stage-maroc/api),
-// les données viennent de la base MySQL : les offres, les candidatures
-// et les statuts sont vraiment enregistrés et partagés.
-// Sinon (aperçu publié, XAMPP éteint), chaque appel renvoie null
-// et le site garde les données démo de src/data/offres.ts :
+// L'adresse de l'API se règle avec la variable VITE_API_URL
+// (fichier .env, voir .env.example) :
+//   - en local avec XAMPP (valeur par défaut si .env est absent) :
+//       http://localhost/stage-maroc/api
+//   - en ligne, quand le site et l'API sont sur le MÊME domaine
+//     (recommandé : tout sur InfinityFree) :
+//       /api
+//   - en ligne, quand l'API est sur un AUTRE domaine que le site :
+//       https://ton-domaine.com/api
+// Attention : cette valeur est figée au moment du « build »
+// (npm run build). Après l'avoir changée, il faut refaire le build.
+//
+// Si l'API est injoignable, chaque appel renvoie null et le site
+// garde les données démo de src/data/offres.ts :
 // il continue de fonctionner exactement comme avant.
 import type { Candidature, Offre, PendingCompany, Reported, Status } from "./data/offres";
 
-const API_BASE = "http://localhost/stage-maroc/api";
+const API_BASE =
+  (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, "") ||
+  "http://localhost/stage-maroc/api";
 
 type ApiResult<T> = { ok: true; data: T } | { ok: false; error: string };
 
