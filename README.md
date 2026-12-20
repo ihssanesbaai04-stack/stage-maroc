@@ -14,6 +14,20 @@ et l'admin gère les comptes et les offres.
   candidatures reçues (accepter ou refuser).
 - **Espace admin** : gestion des comptes utilisateurs et des offres.
 
+## Aperçu de l'interface
+
+### Accueil
+
+![Accueil](docs/screenshots/accueil.png)
+
+### Offres de stage
+
+![Offres de stage](docs/screenshots/offres.png)
+
+### Mes candidatures
+
+![Mes candidatures](docs/screenshots/mes-candidatures.png)
+
 ## Stack technique
 
 - **Frontend :** React + TypeScript + Vite
