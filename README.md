@@ -1,10 +1,20 @@
 # Stage Maroc
 
-Plateforme de stages au Maroc : les candidats cherchent un stage et postulent
-avec leur CV, les entreprises publient des offres et acceptent ou refusent
-les candidatures, l'admin gère les comptes et les offres.
+Plateforme de stages au Maroc qui relie les candidats, les entreprises et
+l'administration : les candidats cherchent un stage et postulent avec leur CV,
+les entreprises publient des offres et acceptent ou refusent les candidatures,
+et l'admin gère les comptes et les offres.
 
-## Stack
+## Fonctionnalités
+
+- **Espace candidat** : recherche d'offres par domaine et par ville,
+  candidature avec CV, suivi du statut dans « Mes candidatures »
+  (en attente, acceptée ou refusée).
+- **Espace entreprise** : publication d'offres de stage et gestion des
+  candidatures reçues (accepter ou refuser).
+- **Espace admin** : gestion des comptes utilisateurs et des offres.
+
+## Stack technique
 
 - **Frontend :** React + TypeScript + Vite
 - **Backend :** PHP (API dans `api/`)
@@ -25,3 +35,7 @@ npm run dev
 4. Vérifier : `http://localhost/stage-maroc/api/offres.php`
 
 Sans XAMPP, le site fonctionne avec les données démo.
+
+## Auteur
+
+Ihssane Sbaai — étudiante en développement digital (OFPPT).
